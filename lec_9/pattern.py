@@ -219,6 +219,8 @@ def multiplication_grid(size):
         print(' '.join(row))
 
 
+# lambda function as a shortcut to create a quick, one-time-use function in Python without giving it a name.
+
 def run_all_patterns():
     """Run all pattern programs together for demonstration.
 
